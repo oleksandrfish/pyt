@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": "c:\\Users\\CODER\\Desktop\\py\\.venv\\Scripts\\python.exe",
+  "python.terminal.activateEnvironment": true,
+  "git.ignoredRepositories": [
+    "c:\\Users\\CODER\\Desktop\\py\\AI-with-Python"
+  ]
+}
